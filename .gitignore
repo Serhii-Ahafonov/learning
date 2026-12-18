@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+node_modules/
+build/
+dist/
+coverage/
+.expo/
+.env
+.env.*
+!.env.example
+*.log
